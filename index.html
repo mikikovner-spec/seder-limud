@@ -309,8 +309,7 @@ body.onboarding .app{grid-template-columns:1fr}
 .brandRow{display:flex;align-items:center;gap:8px}
 .rail .brandRow{flex-direction:column}
 .tagline.hTag{justify-content:center}
-.tagline.hTag::before{content:"";height:1px;width:18px;background:rgba(233,194,122,.55)}
-html.noTagLines .tagline.hTag::before,html.noTagLines .tagline.hTag::after{display:none}
+.tagline.hTag::before,.tagline.hTag::after{display:none}
 .tagline{font-family:"Bellefair",var(--font-display);font-weight:400;-webkit-text-stroke:0;color:#e9c27a;font-size:12.5px;letter-spacing:.03em;line-height:1.2;display:flex;align-items:center;gap:6px;white-space:nowrap;text-shadow:0 1px 6px rgba(0,0,0,.4)}
 .tagline::after{content:"";height:1px;width:18px;background:rgba(233,194,122,.55)}
 .rail .tagline{font-size:11px}.rail .tagline::after{display:none}

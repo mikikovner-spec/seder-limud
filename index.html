@@ -305,10 +305,15 @@ body.onboarding .app{grid-template-columns:1fr}
 .brand .brandTxt{font-family:var(--font-brand);font-size:34px;line-height:1;letter-spacing:0;color:var(--gold-2);text-shadow:0 2px 14px rgba(0,0,0,.35)}
 .topbar .brand svg{width:42px;height:42px;stroke-width:1.6}
 .rail .brand .brandTxt{font-size:30px}
-.brandCol{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.topbar .brand,.rail .brand{flex-direction:column;align-items:center;gap:2px}
+.brandRow{display:flex;align-items:center;gap:8px}
+.rail .brandRow{flex-direction:column}
+.tagline.hTag{justify-content:center}
+.tagline.hTag::before{content:"";height:1px;width:18px;background:rgba(233,194,122,.55)}
+html.noTagLines .tagline.hTag::before,html.noTagLines .tagline.hTag::after{display:none}
 .tagline{font-family:"Bellefair",var(--font-display);font-weight:400;-webkit-text-stroke:0;color:#e9c27a;font-size:12.5px;letter-spacing:.03em;line-height:1.2;display:flex;align-items:center;gap:6px;white-space:nowrap;text-shadow:0 1px 6px rgba(0,0,0,.4)}
 .tagline::after{content:"";height:1px;width:18px;background:rgba(233,194,122,.55)}
-.rail .brandCol{align-items:center}.rail .tagline{font-size:11px}.rail .tagline::after{display:none}
+.rail .tagline{font-size:11px}.rail .tagline::after{display:none}
 .tagline.regTag{justify-content:center;font-size:19px;gap:10px;margin:6px 0 2px}
 .tagline.regTag::before,.tagline.regTag::after{content:"";height:1px;width:28px;background:rgba(233,194,122,.55)}
 
@@ -620,7 +625,7 @@ body.regMode .main,body.regMode .tabbar,body.regMode .rail{display:none}
 <body>
 <div class="app">
   <aside class="rail" aria-label="ניווט">
-    <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 22h24M8 22a8 8 0 0 1 16 0"/><path d="M16 6v3M6.5 10.5l2 2M25.5 10.5l-2 2M2 17h3M27 17h3"/></svg><span class="brandCol"><span class="brandTxt">נכספתי</span><span class="tagline">לומדים. מתמידים. מתחברים לחיים</span></span></div>
+    <div class="brand"><span class="brandRow"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 22h24M8 22a8 8 0 0 1 16 0"/><path d="M16 6v3M6.5 10.5l2 2M25.5 10.5l-2 2M2 17h3M27 17h3"/></svg><span class="brandTxt">נכספתי</span></span><span class="tagline hTag">לומדים. מתמידים. מתחברים לחיים</span></div>
     <a href="#today" data-nav><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>היום</a>
     <a href="#dashboard" data-nav><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>דשבורד</a>
     <a href="#connect" data-nav class="connNav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h6.5v14H3zM9.5 6.5l5.6-2.3 5.4 13-5.6 2.3z"/><path d="M5 9h2.5M11.3 9.6l2.4-1M5 12h2.5"/></svg>מחוברים<span class="badge" data-badge hidden></span></a>
@@ -634,7 +639,7 @@ body.regMode .main,body.regMode .tabbar,body.regMode .rail{display:none}
       <canvas id="sky" aria-hidden="true"></canvas>
       <div class="heroIn">
         <div class="topbar">
-          <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 22h24M8 22a8 8 0 0 1 16 0"/><path d="M16 6v3M6.5 10.5l2 2M25.5 10.5l-2 2M2 17h3M27 17h3"/></svg><span class="brandCol"><span class="brandTxt">נכספתי</span><span class="tagline">לומדים. מתמידים. מתחברים לחיים</span></span></div>
+          <div class="brand"><span class="brandRow"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 22h24M8 22a8 8 0 0 1 16 0"/><path d="M16 6v3M6.5 10.5l2 2M25.5 10.5l-2 2M2 17h3M27 17h3"/></svg><span class="brandTxt">נכספתי</span></span><span class="tagline hTag">לומדים. מתמידים. מתחברים לחיים</span></div>
           <a class="iconBtn" id="gear" href="#settings" aria-label="הגדרות" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></a>
         </div>
         <div class="dedFixed" id="dedFixed"></div>

@@ -619,6 +619,29 @@ body.regMode .main,body.regMode .tabbar,body.regMode .rail{display:none}
 .dedList{display:flex;flex-direction:column;gap:12px}
 .dedItem input{font:inherit;font-size:16px;background:rgba(5,10,28,.55);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:10px 12px;color:var(--ink);width:100%;box-sizing:border-box}
 .dedItem .linkBtn{align-self:flex-start}
+
+/* yahrzeit: 25 Kislev, and the chesed task */
+.yahrBanner{margin:10px 0 2px;padding:14px 50px;text-align:center;align-items:center;border-radius:16px;background:linear-gradient(160deg,rgba(242,101,34,.95),rgba(214,78,16,.95));border:1.5px solid rgba(255,255,255,.9);color:#fff;display:flex;flex-direction:column;gap:3px;position:relative;box-shadow:0 8px 24px rgba(242,101,34,.4)}
+.yahrBanner[hidden]{display:none}
+.yahrBanner b{font-size:15px;font-weight:800;line-height:1.3}
+.yahrBanner span{font-size:13.5px;line-height:1.4;opacity:.95}
+.yahrBanner::before,.yahrBanner::after{content:"";position:absolute;top:50%;transform:translateY(-50%);width:26px;height:26px;background:#fff;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M7%2011h10l-1%2010H8z%22/%3E%3Cpath%20d%3D%22M12%2011V9%22/%3E%3Cpath%20d%3D%22M12%202.5c1.6%201.9%202.2%203.1%202.2%204.2a2.2%202.2%200%200%201-4.4%200c0-1.1.6-2.3%202.2-4.2z%22%20fill%3D%22black%22%20stroke%3D%22none%22/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M7%2011h10l-1%2010H8z%22/%3E%3Cpath%20d%3D%22M12%2011V9%22/%3E%3Cpath%20d%3D%22M12%202.5c1.6%201.9%202.2%203.1%202.2%204.2a2.2%202.2%200%200%201-4.4%200c0-1.1.6-2.3%202.2-4.2z%22%20fill%3D%22black%22%20stroke%3D%22none%22/%3E%3C/svg%3E") center/contain no-repeat}
+.yahrBanner::before{right:14px}.yahrBanner::after{left:14px}
+.cal button.yahr{outline:2px solid #f26522;outline-offset:1px;box-shadow:0 0 12px rgba(242,101,34,.55)}
+.cal button.yahr .hdd{color:#ffb38a;opacity:1;font-weight:700}
+.cal button.yahr::before{content:"";position:absolute;top:3px;inset-inline-start:3px;width:7px;height:7px;border-radius:50%;background:#f26522;box-shadow:0 0 6px #f26522}
+.dayC.yahr{border-color:#f26522;box-shadow:0 0 0 1px #f26522 inset,0 6px 18px rgba(242,101,34,.3)}
+.dayC.yahr .hd{color:#ffb38a;font-weight:700}
+ul.tasks li.secHead.chesedHead{color:#ff9a62}
+ul.tasks li.chesed .box{border-color:rgba(242,101,34,.8)}
+ul.tasks li.chesed input:checked+.box{background:linear-gradient(160deg,#ff9a62,#f26522 60%,#c94a10);border-color:#f26522;box-shadow:0 0 12px rgba(242,101,34,.5)}
+ul.tasks li.chesed input:checked+.box svg{stroke:#fff}
+ul.tasks li.chesed .name{color:#ffb38a}
+.card h2.chesedH{color:#ff9a62}
+.cfg.chesed .cfgName{color:#ffb38a}
+.cfg.chesed{border-color:rgba(242,101,34,.45)}
+.lm.chesed .disc{box-shadow:0 0 0 1px rgba(242,101,34,.6),0 0 14px rgba(242,101,34,.25)}
+.lm.chesed small{color:#ffb38a}
 </style>
 </head>
 <body>
@@ -643,6 +666,7 @@ body.regMode .main,body.regMode .tabbar,body.regMode .rail{display:none}
         </div>
         <div class="dedFixed" id="dedFixed"></div>
         <div class="dedRow" id="dedication" hidden></div>
+        <div class="yahrBanner" id="yahrBanner" hidden></div>
         <div class="eyebrow" id="eyebrow"></div>
         <p class="nichQ">״וְאָמַר: נִכְסַפְתִּי מְאֹד לְהַמְשִׁיךְ אֶת הָעוֹלָם אֶל עֲשִׂיָּה, שֶׁיִּהְיֶה חִיּוּב אֵצֶל כָּל אֶחָד וְאֶחָד לִלְמוֹד כָּךְ וְכָךְ בְּכָל יוֹם וְלֹא יַעֲבֹר״ <span style="color:var(--gold)">(שיחות הר״ן, י״ט)</span></p>
         <h1 id="greet"></h1>
